@@ -16,5 +16,13 @@ Discord-SFZ-GM-Bank - wip
 * Gregjazz Jazz Funk Kit: http://www.orangetreesamples.com/download/JazzFunkKit.rar
 * Gregjazz Xmas Bass: http://www.gregjazz.com/upload/XmasBass.rar
 * Ivy Audio Piano in 162: https://ivyaudio.com/Piano-in-162
-* ML Brass - SFZ: https://vi-control.net/community/threads/sampling-a-guitar-and-2-french-horns-1-1-update.61472/
-* ..
+* ML Brass SFZ: https://vi-control.net/community/threads/sampling-a-guitar-and-2-french-horns-1-1-update.61472
+* MTG Trumpet: https://freesound.org/people/MTG/packs/20232/
+* PastToFuture Motown Drums Vol 6: https://gumroad.com/pasttofuturesamples
+* Pettinhouse Brush Kit: https://www.pettinhouse.com/html/download.html
+* Pettinhouse Directbass2: https://www.pettinhouse.com/html/download.html
+* Pettinhouse Vinyl Hammond: https://www.pettinhouse.com/html/download.html
+* Pettinhouse Yamaha Kit: https://www.pettinhouse.com/html/download.html
+* Pianobook SFZ: https://www.pianobook.co.uk/library/category/pianos/sfz
+* Sasje's The Trumpet: https://bigcatinstruments.blogspot.com/2014/08/sasjes-instruments.html
+* The Metal Kick Drum: https://themetalkickdrum.com
